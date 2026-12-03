@@ -1,0 +1,4 @@
+# Elimizdeki urunlerin barkodlari, her satira bir tane.
+# '#' ile baslayan satirlar yok sayilir.
+# Ornek (Nutella 400 g):
+3017620422003
